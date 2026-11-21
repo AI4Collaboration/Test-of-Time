@@ -1,4 +1,4 @@
-# Test of Time: Rethinking Temporal Signal of Benchmark Contamination
+# [ACL 2026] Test of Time: Rethinking Temporal Signal of Benchmark Contamination
 
 ## Repository Structure
 
